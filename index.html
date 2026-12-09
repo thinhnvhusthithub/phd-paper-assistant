@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhD Paper Assistant – Trợ lý Đọc · Viết · Đăng báo quốc tế</title>
+  <meta name="description" content="Web app miễn phí hỗ trợ nghiên cứu sinh đọc, viết và đăng bài báo khoa học quốc tế (Tiếng Việt / English)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <a href="#/" class="brand">🎓 <span>PhD Paper Assistant</span></a>
+    <div class="topbar-right">
+      <span id="aiStatus" class="ai-status"></span>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="vi" class="lang-btn">VI</button>
+        <button data-lang="en" class="lang-btn">EN</button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar"></nav>
+    <main id="app" class="content" tabindex="-1"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

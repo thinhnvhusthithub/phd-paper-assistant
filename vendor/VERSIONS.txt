@@ -1,0 +1,5 @@
+marked 12.0.2 MIT
+dompurify 3.1.6 (MPL-2.0 OR Apache-2.0)
+pdfjs-dist 4.10.38 Apache-2.0
+mammoth 1.8.0 BSD-2-Clause
+@anthropic-ai/sdk 1.18.0 Apache-2.0
